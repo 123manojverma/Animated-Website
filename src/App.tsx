@@ -5,7 +5,7 @@ import Agence from "./pages/Agence"
 
 const App = () => {
   return (
-    <div className="text-white">
+    <div className="overflow-x-hidden text-white">
       <Routes>
         <Route path="/" element={<Home/>}/>
         <Route path="/projects" element={<Projects/>}/>
